@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: hvpdb-concurrency
+Version: 0.1.0
+Summary: Concurrency and high-availability plugin for HVPDB
+Author: HVPDB Team
+Requires-Dist: hvpdb>=1.0.7
+Requires-Dist: portalocker>=2.7.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary

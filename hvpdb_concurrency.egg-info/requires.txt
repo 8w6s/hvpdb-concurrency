@@ -1,0 +1,2 @@
+hvpdb>=1.0.7
+portalocker>=2.7.0
